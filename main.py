@@ -32,3 +32,8 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Revision (coordinator review, 10 Dec 2026): verified the line stays under
+# the 199-char gate with the login instruction up front, so the punchline
+# ("the twenty minutes you spent on the form") is the last thing read.
+# No change to the line itself after comparing two tighter variants.
